@@ -1,6 +1,9 @@
 # Java Weather Information App
 A comprehensive Java Weather GUI application that provides real-time weather information using the OpenWeatherMap API. This application demonstrates API integration, GUI development with Java Swing, error handling, and user-friendly interface design.
 
+![weather info app](https://github.com/user-attachments/assets/165df9cc-b355-45e1-bfe4-c9aa85b5204d)
+
+
 ## Features
 
 ### Core Functionality
